@@ -1,0 +1,31 @@
+<html>
+<head>
+<title>Users</title>
+</head>
+
+<body>
+
+<h1>Users Page</h1>
+
+<a href="/admin/users/add">Add New User</a>
+
+<ol>
+
+<% users.forEach(user => { %>
+
+<li>
+
+<%= user.name %> - <%= user.email %> - <%= user.role %>
+
+<a href="/admin/users/edit/<%= user._id %>">Edit</a>
+
+<a href="/admin/users/delete/<%= user._id %>">Delete</a>
+
+</li>
+
+<% }) %>
+
+</ol>
+
+</body>
+</html>
